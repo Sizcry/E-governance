@@ -1,0 +1,9 @@
+{
+    "python.analysis.extraPaths": [
+      "C:/Users/ronis/AppData/Local/Programs/Python/Python312/Lib/site-packages"
+    ],
+    "python.analysis.diagnosticSeverityOverrides": {
+      "reportMissingImports": "none"
+    }
+  }
+  
